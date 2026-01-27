@@ -3,4 +3,4 @@
 </p>
 
 <p align="center">
-◟Pixie ‿‿ Pix◞◟
+◟Pixie ‿ Sentient ‿ Pix◞◟
